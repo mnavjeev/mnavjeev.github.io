@@ -288,6 +288,10 @@ p {
     font-size: 14px;
 }
 
+.hide-abstracts .paper-links > details {
+    display: none;
+}
+
 .journal-status {
     color: #333;
     font-family: var(--font-body);
