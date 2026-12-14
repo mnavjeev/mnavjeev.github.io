@@ -73,7 +73,6 @@
           Compliers, Defiers, and the Evaluation of Information Interventions<br /><small
             >(with
             <a
-              class="coauthor"
               href="http://www.marcocastillo.org"
               target="_blank"
               >Marco Castillo</a
@@ -123,7 +122,6 @@
         <!--   Data<br /><small -->
         <!--     >(with -->
         <!--     <a -->
-        <!--       class="coauthor" -->
         <!--       href="https://denischetverikov.wordpress.com" -->
         <!--       target="_blank" -->
         <!--       >Denis Chetverikov</a -->
@@ -166,7 +164,7 @@
         <p class="paper-title">
           Choosing the Dictionary and Penalty for IV-LASSO<br /><small
             >(with
-            <a class="coauthor" href="https://yukunma.com" target="_blank"
+            <a href="https://yukunma.com" target="_blank"
               >Yukun Ma</a
             >
             and Bogdan Salagub).</small
@@ -207,7 +205,6 @@
           Inference under First-Order Degeneracy <br /><small
             >(with
             <a
-              class="coauthor"
               href="https://xinyuebei-econ.github.io"
               target="_blank"
               >Xinyue Bei</a
@@ -291,14 +288,12 @@
           Abadie's Kappa <br /><small
             >(with
             <a
-              class="coauthor"
               href="https://www.rodrigopinto.net"
               target="_blank"
               >Rodrigo Pinto</a
             >
             and
             <a
-              class="coauthor"
               href="http://www.econ.ucla.edu/andres/research.html"
               target="_blank"
               >Andres Santos</a
@@ -340,7 +335,6 @@
           High-Dimensional Controls <br /><small
             >(with
             <a
-              class="coauthor"
               href="http://www.adambaybutt.org"
               target="_blank"
               >Adam Baybutt</a
@@ -383,8 +377,8 @@
     </main>
     <script>
       document.querySelector("main").addEventListener("click", function (e) {
-        var link = e.target.closest("a");
-        if (!link || link.classList.contains("coauthor")) return;
+        var link = e.target.closest(".paper-resources a");
+        if (!link) return;
         var href = link.getAttribute("href") || "";
         if (
           !href.endsWith(".pdf") &&

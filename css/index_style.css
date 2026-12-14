@@ -174,20 +174,6 @@ main a:hover {
     color: #2774AE;
 }
 
-main a.coauthor {
-    color: #003B5C;
-    text-decoration: underline;
-    text-decoration-style: dotted;
-    text-underline-offset: 2px;
-    font-family: inherit;
-    transition: color 0.15s ease;
-}
-
-main a.coauthor:hover {
-    color: #2774AE;
-    text-decoration-style: solid;
-}
-
 nav a {
     float: left;
     color: #333;
@@ -362,14 +348,6 @@ p {
 
     main a:hover {
         color: #b0cfed;
-    }
-
-    main a.coauthor {
-        color: #d4d4d4;
-    }
-
-    main a.coauthor:hover {
-        color: #8BB8E8;
     }
 
     .subhead {
