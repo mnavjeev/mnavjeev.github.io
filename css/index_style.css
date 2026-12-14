@@ -34,9 +34,47 @@
     font-display: swap;
 }
 
+/* PP Neue Montreal: trial files live only on this machine (git-ignored) */
+@font-face {
+    font-family: 'neuemontreal-light';
+    src: url('fonts/neue-montreal/PPNeueMontreal-Light.otf') format('opentype');
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'neuemontreal-regular';
+    src: url('fonts/neue-montreal/PPNeueMontreal-Regular.otf') format('opentype');
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'neuemontreal-textbook';
+    src: url('fonts/neue-montreal/PPNeueMontrealText-Book.otf') format('opentype');
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'neuemontreal-semibold';
+    src: url('fonts/neue-montreal/PPNeueMontreal-Semibold.otf') format('opentype');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Site fonts. To switch back to Lato use 'latolight', 'latobold' and normal. */
+:root {
+    --font-body: 'neuemontreal-light', sans-serif;
+    --font-heading: 'neuemontreal-semibold', sans-serif;
+    --body-spacing: 0.03em;
+}
+
 h1 {
     color: #2774AE;
-    font-family: latobold;
+    font-family: var(--font-heading);
+    letter-spacing: normal;
     padding-top: 4%;
     font-size: 28px;
     line-height: 28px;
@@ -48,14 +86,15 @@ h2 {
 }
 
 h3 {
-    font-family: latolight;
+    font-family: var(--font-body);
     font-size: 16px;
 }
 
 
 body {
     background-color: #f9f9f9;
-    font-family: latolight;
+    font-family: var(--font-body);
+    letter-spacing: var(--body-spacing);
     line-height: 1.6em;
     font-size: 16px;
     max-width: 600px;
@@ -143,7 +182,7 @@ details > summary:hover {
 main a {
     color: #003B5C;
     text-decoration: none;
-    font-family: 'latolight';
+    font-family: var(--font-body);
     transition: color 0.15s ease;
 }
 
@@ -223,7 +262,7 @@ p {
 
 .subhead {
     line-height: 1em;
-    font-family: latolight;
+    font-family: var(--font-body);
     font-size: 16px;
     margin-top: 10px;
     margin-bottom: 0px;
@@ -234,7 +273,7 @@ p {
 
 .subsubhead {
     line-height: 1em;
-    font-family: latolight;
+    font-family: var(--font-body);
     font-size: 16px;
     margin-bottom: 10px;
 }
@@ -251,7 +290,7 @@ p {
 
 .journal-status {
     color: #333;
-    font-family: latolight;
+    font-family: var(--font-body);
     font-weight: normal;
 }
 
