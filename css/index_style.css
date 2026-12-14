@@ -55,9 +55,10 @@
     font-display: swap;
 }
 
-/* Site fonts. To switch back to Lato use 'latolight', 'latobold' and normal. */
+/* Site fonts. For Lato use 'latolight', 'latoregular', 'latobold' and normal. */
 :root {
     --font-body: 'neuemontreal-light', sans-serif;
+    --font-subhead: 'neuemontreal-regular', sans-serif;
     --font-heading: 'neuemontreal-semibold', sans-serif;
     --body-spacing: 0.03em;
 }
@@ -72,8 +73,9 @@ h1 {
     margin-bottom: -4px;
 }
 
-h2 {
+nav h2 {
     font-size: 18px;
+    font-weight: 400;
 }
 
 h3 {
@@ -228,7 +230,9 @@ p, li {
 
 .subhead {
     line-height: 1em;
-    font-family: var(--font-body);
+    font-family: var(--font-subhead);
+    font-weight: 400;
+    letter-spacing: 0.008em;
     font-size: 16px;
     margin-top: 10px;
     margin-bottom: 0px;
@@ -384,7 +388,7 @@ p, li {
         line-height: 24px;
     }
 
-    h2 {
+    nav h2 {
         font-size: 16px;
     }
 
