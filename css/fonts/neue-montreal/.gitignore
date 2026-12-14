@@ -1,0 +1,7 @@
+# Keep other previews local. These four fonts are cleared for publication.
+*
+!.gitignore
+!PPNeueMontreal-Light.otf
+!PPNeueMontreal-Regular.otf
+!PPNeueMontreal-Semibold.otf
+!PPNeueMontrealText-Book.otf

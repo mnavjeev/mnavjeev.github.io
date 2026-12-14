@@ -34,7 +34,7 @@
     font-display: swap;
 }
 
-/* PP Neue Montreal: trial files live only on this machine (git-ignored) */
+/* PP Neue Montreal */
 @font-face {
     font-family: 'neuemontreal-light';
     src: url('fonts/neue-montreal/PPNeueMontreal-Light.otf') format('opentype');
