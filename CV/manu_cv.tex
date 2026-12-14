@@ -6,15 +6,23 @@
 % Don't like 10pt? Try 11pt or 12pt
 \documentclass[10pt]{article}
 \usepackage{fontspec}
-\setmainfont{Lato}[
+% Load the website fonts whether XeLaTeX runs from the repo root or CV/.
+\IfFileExists{CV/manu_cv.tex}{\def\siteroot{.}}{\def\siteroot{..}}
+\newcommand*{\cvfontdir}{\siteroot/css/fonts/neue-montreal/}
+\setmainfont{PPNeueMontreal}[
+    Path = \cvfontdir,
+    Extension = .otf,
+    LetterSpace = 1.5,
     UprightFont = *-Light,
-    BoldFont = *-Bold,
-    ItalicFont = *-LightItalic,
-    BoldItalicFont = *-BoldItalic
+    BoldFont = *-Semibold,
+    BoldFeatures = {LetterSpace=0, WordSpace=1.15},
+    % The bundled fonts have no italic cuts.
+    ItalicFont = *-Light,
+    ItalicFeatures = {FakeSlant=0.18},
+    BoldItalicFont = *-Semibold,
+    BoldItalicFeatures = {FakeSlant=0.18}
 ]
-\newfontfamily\latosemibold{Lato}[
-    UprightFont = *-Regular
-]
+\newfontface\sectionfont{PPNeueMontreal-Regular.otf}[Path = \cvfontdir, LetterSpace = 2]
 
 \usepackage[linkcolor = black]{hyperref}
 
@@ -201,7 +209,7 @@
 \renewcommand{\section}[1]{\pagebreak[3]%
     \vspace{1.6\baselineskip}%
     \phantomsection\addcontentsline{toc}{section}{#1}%
-    \noindent\llap{\latosemibold\smash{\parbox[t]{\marginparwidth}{\hyphenpenalty=10000\raggedright #1}}}%
+    \noindent\llap{\sectionfont\smash{\parbox[t]{\marginparwidth}{\hyphenpenalty=10000\raggedright #1}}}%
     \vspace{-\baselineskip}\par}
 
 %%% LISTS
@@ -321,7 +329,7 @@
 
 \begin{tabular}{@{}l @{\hskip0.9in}l}
 Texas A\&M Department of Economics      &  Email: \href{mailto:mnavjeevan@tamu.edu}     {mnavjeevan@tamu.edu} \\
-2935 Research Pw, Office 244 &   Web: \href{https://navjeevan.dev}{https:/\!\!/\! navjeevan.dev}\\
+2935 Research Pw, Office 244 &   Web: \url{https://navjeevan.dev}\\
 College Station, TX 77843 \\
 \end{tabular}
 
@@ -446,7 +454,7 @@ Econometrics, Causal Inference, Machine Learning
 \section{Publications}
 
 \begin{bibenum}
-    \item \href{https://arxiv.org/abs/2301.06283}{Doubly-Robust Inference for Conditional Average Treatment Effects with High-Dimensional Controls} (with Adam Baybutt) --- \textit{Journal of Econometrics}, January 2026
+    \item \href{https://arxiv.org/abs/2301.06283}{Doubly-Robust Inference for Conditional Average Treatment Effects with High-Dimensional~Controls} (with Adam Baybutt) --- \textit{Journal of Econometrics}, January 2026
     \item \href{https://www.econometricsociety.org/publications/econometrica/2026/07/01/Identification-in-Instrumental-Variables-Models-The-Central-Role-of-Abadies-Kappa}{Identification in Instrumental Variables Models: The Central Role of Abadie's Kappa} (with Rodrigo Pinto and Andres Santos) --- \textit{Econometrica}, July 2026
     \item \href{https://www.sciencedirect.com/science/article/abs/pii/S0304407626001685}{An Identification and Dimensionality Robust Test for Instrumental Variables Models} --- \textit{Journal of Econometrics}, November 2026 
 \end{bibenum}
@@ -522,7 +530,10 @@ University of California, Los Angeles
 \end{outerlist}
 
 \section{Refereeing}
-American Economic Review, Econometrics Journal, Econometric Reviews,  Econometric Theory, Journal of Business and Economic Statistics, Journal of Econometrics, Journal of Political Economy, Review of Economics and Statistics, Quantitative Economics 
+{\raggedright
+American Economic Review, Econometrics Journal, Econometric Reviews, Econometric~Theory,
+Journal of Business and Economic Statistics, Journal of Econometrics, Journal~of~Political~Economy,
+Review of Economics and Statistics, Quantitative Economics\par}
 
 %
 % \section{References}
