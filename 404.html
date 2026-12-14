@@ -2,6 +2,12 @@
 <html lang="en">
 
 <head>
+    <meta charset="utf-8">
+    <!-- Missing URLs can be nested. A local preview already sits in the site root. -->
+    <base href="/">
+    <script>
+        if (location.protocol === 'file:') document.querySelector('base').remove();
+    </script>
     <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-XEL1VLG5BY"></script>
     <script>
@@ -12,27 +18,27 @@
     gtag('config', 'G-XEL1VLG5BY');
     </script>
     <title>Manu Navjeevan - 404</title>
-    <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="description" content="Manu Navjeevan Personal Website">
     <meta name="author" content="Manu">
     <meta name="viewport" content="width=device-width, initial-scale = 1.0">
-    <meta name="theme-color" content="#f9f9f9">
-    <link rel="stylesheet" type="text/css" href="/css/index_style.css">
-    <link rel="shortcut icon" href="/favicon.ico">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-    <link rel="manifest" href="/site.webmanifest">
+    <meta name="theme-color" content="#f9f9f9" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#1c1c1c" media="(prefers-color-scheme: dark)">
+    <link rel="stylesheet" type="text/css" href="css/index_style.css">
+    <link rel="shortcut icon" href="favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+    <link rel="manifest" href="site.webmanifest">
 </head>
 <body>
     <header>
-        <a href="/index.html"><h1>Manu Navjeevan</h1></a>
-        <nav><a href="/index.html">
+        <a href="index.html"><h1>Manu Navjeevan</h1></a>
+        <nav><a href="index.html">
                 <h2>About</h2>
-            </a><a href="/research.html">
+            </a><a href="research.html">
                 <h2>Research</h2>
-            </a><a href="/CV/manu_cv.pdf" target="_blank">
+            </a><a href="CV/manu_cv.pdf" target="_blank">
                 <h2>CV</h2>
             </a>
         </nav>
@@ -42,7 +48,7 @@
         <p class="error-title">
         <b>404 Error</b>
         </p>
-        <p>The page you are looking for does not seem to exist. To return back to my home page check <a href="/index.html">here</a>. If you were referred to this specific web address please let me know of the issue at <a href="mailto:mnavjeevan@gmail.com">mnavjeevan [at] gmail.com</a>.</p>
+        <p>The page you are looking for does not seem to exist. To return back to my home page check <a href="index.html">here</a>. If you were referred to this specific web address please let me know of the issue at <a href="mailto:mnavjeevan@gmail.com">mnavjeevan [at] gmail.com</a>.</p>
     </section>
     </main>
 </body>
