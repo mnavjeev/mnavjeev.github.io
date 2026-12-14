@@ -233,8 +233,6 @@ p, li {
     margin-top: 10px;
     margin-bottom: 0px;
     color: black;
-    border-left: 3px solid #2774AE;
-    padding-left: 8px;
 }
 
 .subsubhead {
@@ -365,7 +363,6 @@ p, li {
 
     .subhead {
         color: #d4d4d4;
-        border-left-color: #8BB8E8;
     }
 
     .byline {
