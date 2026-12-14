@@ -287,6 +287,10 @@ p {
     grid-area: 1 / 2;
 }
 
+.paper-resources a + a {
+    margin-inline-start: 0.15em;
+}
+
 .paper-resources::before {
     content: "";
     display: inline-block;
