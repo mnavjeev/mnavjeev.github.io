@@ -288,7 +288,7 @@ p {
 }
 
 .paper-resources a + a {
-    margin-inline-start: 0.15em;
+    margin-inline-start: 0.5em;
 }
 
 .paper-resources::before {
